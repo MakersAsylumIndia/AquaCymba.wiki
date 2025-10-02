@@ -33,3 +33,10 @@ Trying different motor drivers for our B.O motors connected to wheels
 # Full Circuit Diagram
 <img width="3000" height="2026" alt="Full Circuit Diagram" src="https://github.com/user-attachments/assets/449a7832-4048-403f-ba4e-adecad116d97" />
 
+## Laser Cutting
+![IMG_5159](https://github.com/user-attachments/assets/f0893182-cb82-4aaa-977f-a6153fa18df8)
+![IMG_5160](https://github.com/user-attachments/assets/9f472e06-acb9-48f8-becc-4a6ba50c44e4)
+![IMG_5161](https://github.com/user-attachments/assets/40105a80-f55e-41a1-87aa-1863d0270272)
+![IMG_5162](https://github.com/user-attachments/assets/2268f893-913a-4863-826b-e18ffea0ca4e)
+
+
