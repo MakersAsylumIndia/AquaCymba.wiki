@@ -42,5 +42,10 @@ Trying different motor drivers for our B.O motors connected to wheels
 ## Sticker Printing
 ![IMG_5166](https://github.com/user-attachments/assets/77ed4fcc-59fd-4ea3-9a11-4a360d274191)
 
+## Game Night
+![IMG_5170](https://github.com/user-attachments/assets/0e5ee16b-7bc8-4b32-84a6-9d5f7c747905)
+![IMG_5171](https://github.com/user-attachments/assets/6e619fd1-0855-4dbe-a5e8-4ff13cc18087)
+
+
 
 
