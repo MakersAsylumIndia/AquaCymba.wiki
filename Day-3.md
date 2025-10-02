@@ -39,4 +39,8 @@ Trying different motor drivers for our B.O motors connected to wheels
 ![IMG_5161](https://github.com/user-attachments/assets/40105a80-f55e-41a1-87aa-1863d0270272)
 ![IMG_5162](https://github.com/user-attachments/assets/2268f893-913a-4863-826b-e18ffea0ca4e)
 
+## Sticker Printing
+![IMG_5166](https://github.com/user-attachments/assets/77ed4fcc-59fd-4ea3-9a11-4a360d274191)
+
+
 
