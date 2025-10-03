@@ -14,6 +14,20 @@ The primary function of our project is to rotate a conveyor belt mechanism that 
 
 In all, we tried multiple methods and were verified (by a mentor) to continue.
 
+## 3D printing Small Hinges
+Another thing we had to do was simply make some 3D printed models of to hinges. Our plan for the conveyor belt was that two hinges on two ends, where one edge would connect a roller perpendicular to the belt. This was conducted by one of my teammates who made an initial design and made multiple 3D prints (some of which didn't connect properly)
+
+### Images of Designs for the hinge
+<img width="367" height="576" alt="Screenshot 2025-10-03 at 10 18 24 AM" src="https://github.com/user-attachments/assets/cf8af906-b504-4bd6-a16c-bcee5a273874" />
+
+### Images of Attempted 3D prints
+![IMG_5187](https://github.com/user-attachments/assets/b19fead5-133f-4178-b800-2b797fc4e9a1)
+
+### Images of connected PVC Pipes (Rollers)
+![IMG_5185](https://github.com/user-attachments/assets/a3dcc043-c85d-4ca6-a21a-1f12088d5641)
+![IMG_5186](https://github.com/user-attachments/assets/3d558ab7-8686-40a4-ae69-d3bc89802aed)
+
+
 ## Images of trying out different Soldering Methods and making the Conveyor Belt
 ### Images of Teammate working
 ![IMG_5175](https://github.com/user-attachments/assets/b1308e43-7cdf-42cf-9cf3-0ad3c3319d46)
