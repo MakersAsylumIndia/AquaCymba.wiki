@@ -15,5 +15,5 @@ The primary function of our project is to rotate a conveyor belt mechanism that 
 In all, we tried multiple methods and were verified (by a mentor) to continue.
 
 ## Images of trying out different Soldering Methods and making the Conveyor Belt
-
+![IMG_5175](https://github.com/user-attachments/assets/b1308e43-7cdf-42cf-9cf3-0ad3c3319d46)
 
