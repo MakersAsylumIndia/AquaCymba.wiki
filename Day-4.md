@@ -15,7 +15,6 @@ The primary function of our project is to rotate a conveyor belt mechanism that 
 In all, we tried multiple methods and were verified (by a mentor) to continue.
 
 ## Images of trying out different Soldering Methods and making the Conveyor Belt
-
 ### Images of Teammate working
 ![IMG_5175](https://github.com/user-attachments/assets/b1308e43-7cdf-42cf-9cf3-0ad3c3319d46)
 ![IMG_5176](https://github.com/user-attachments/assets/e3e12d71-2a59-49bd-9385-5154148a421b)
@@ -23,7 +22,12 @@ In all, we tried multiple methods and were verified (by a mentor) to continue.
 ### Different Connecting Methods
 
 From Top to Bottom, these included making hole punches and stitching, soldering (fusion) the conveyor belt, and using tape 
+![IMG_5177](https://github.com/user-attachments/assets/9b0e24d0-37ea-4eb9-8666-9f205d76db45)
 
 Only the middle was approved
+
+## Additional Moments
+### Teammates deliberating on what design we should pursue:
+
 
 
