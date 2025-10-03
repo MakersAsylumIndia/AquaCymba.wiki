@@ -2,9 +2,18 @@
 For today's objective, we hope to run through some code and run different iterations of our circuit using ESP-32 Wroom Model (For Wireless Control)
 
 ## Completed Circuit
-One thing we forgot to connect from yesterday was the second motor driver connected to two more B.O motors which would serve the function of rotating our conveyor belt. This turned out to be extremely complicated as the jumper wires were just too messy taking about 1 hour to simply make all the connections. However, even after making all the connections and triple-checking with our wiring with the circuit diagram, only one of all four motors functioned (from an example code).
+One thing we forgot to connect from yesterday was the second motor driver connected to two more B.O. motors, which would serve the function of rotating our conveyor belt. This turned out to be extremely complicated as the jumper wires were just too messy, taking about 1 hour to simply make all the connections. However, even after making all the connections and triple-checking with our wiring with the circuit diagram, only one of all four motors functioned (from an example code).
 
-Thus, our supervisor suggested we remove all the wires and get a fresh set that aren't completely separated. This allowed us to make connections which are more organized, and low-and-behold, all four motors started working. This simply taught us a lesson that wiring can be a huge issue if you don't treat it properly.
+Thus, our supervisor suggested we remove all the wires and get a fresh set that aren't completely separated. This allowed us to make connections which are more organised, and behold, all four motors started working. This simply taught us a lesson that wiring can be a huge issue if you don't treat it properly.
 
 ## Images of Completed Circuit
 ![IMG_5173](https://github.com/user-attachments/assets/31c1abb2-b020-45e5-bd31-c39f47585d8d)
+
+## Soldering the Conveyor Belt
+The primary function of our project is to rotate a conveyor belt mechanism that will help pick up trash. However, the length of our conveyor belt was excessive and would be too long for our boat to handle. Thus, we had to cut up our conveyor belt using power tools and then join them through soldering in order to create a smaller loop. This was conducted by my two other teammates.
+
+In all, we tried multiple methods and were verified (by a mentor) to continue.
+
+## Images of trying out different Soldering Methods and making the Conveyor Belt
+
+
