@@ -7,3 +7,4 @@ One thing we forgot to connect from yesterday was the second motor driver connec
 Thus, our supervisor suggested we remove all the wires and get a fresh set that aren't completely separated. This allowed us to make connections which are more organized, and low-and-behold, all four motors started working. This simply taught us a lesson that wiring can be a huge issue if you don't treat it properly.
 
 ## Images of Completed Circuit
+![IMG_5173](https://github.com/user-attachments/assets/31c1abb2-b020-45e5-bd31-c39f47585d8d)
