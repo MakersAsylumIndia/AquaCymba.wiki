@@ -28,6 +28,6 @@ Only the middle was approved
 
 ## Additional Moments
 ### Teammates deliberating on what design we should pursue:
-
+![IMG_5179](https://github.com/user-attachments/assets/5ba77052-8993-4d4c-8119-1dbe57c224c4)
 
 
