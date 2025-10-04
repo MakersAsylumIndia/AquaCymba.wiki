@@ -1,0 +1,2 @@
+# Day 6
+As the final day of the asylum we were given two extra hours (from 10:00 AM to 8:00 PM) to finish up our projects. From Day 5, we have made extreme amounts of progress and this day is the final push. Yesterday night I planned out how to create the ESP Dashboard on blynk and prepare some code to upload on the microcontroller. My teammates will now focus on preparing the model.
