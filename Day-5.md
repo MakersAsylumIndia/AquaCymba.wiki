@@ -34,5 +34,3 @@ Our 4th Teammate heavily deliberated on how to make the boat structure and talke
 
 ## Additional Moments
 ### Dancing
-
-
