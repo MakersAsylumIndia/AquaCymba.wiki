@@ -23,4 +23,5 @@ Me and one another teammate primarily worked on transferring the circuit from ar
 ![IMG_5209](https://github.com/user-attachments/assets/223931f6-49df-4359-a9ff-fe8e43d59c93)
 ![IMG_5210](https://github.com/user-attachments/assets/2b4e672e-ae9f-4bf4-b647-e0dab88c5f75)
 
-
+### Images of working on the coding
+![IMG_5211](https://github.com/user-attachments/assets/32498979-b17c-4d49-8aba-a120635fea81)
