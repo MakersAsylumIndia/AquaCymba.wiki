@@ -25,3 +25,14 @@ Me and one another teammate primarily worked on transferring the circuit from ar
 
 ### Images of working on the coding
 ![IMG_5211](https://github.com/user-attachments/assets/32498979-b17c-4d49-8aba-a120635fea81)
+
+## Hardware Model (Boat)
+Our 4th Teammate heavily deliberated on how to make the boat structure and talked to another mentor. During their discussions, they finalized making the main frame from big plastic bottles (as we don't have to 3D print or laser cut anything, and avoid making a model) and positioned the motors (forward and back) by propping them on PVC Pipes
+
+### Hardware Construction
+![IMG_5206](https://github.com/user-attachments/assets/770b4a2b-54d0-4501-bb8a-dfe358e9d44b)
+
+## Additional Moments
+### Dancing
+
+
