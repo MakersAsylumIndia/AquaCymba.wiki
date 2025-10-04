@@ -1,2 +1,5 @@
 # Day 5
-Our primary concern for today is to make the main body of the boat that actually floats. Furthermore, we need to make some looping code that allows our boat to manoeuvre.
+Our primary concern for today is to make the main body of the boat that actually floats. Furthermore, we need to make some looping code that allows our boat to manoeuvre. However, we also needed to figure out a way to control the boat in our own terms. Thus switching to an ESP-32 was an essential step, giving us access to manual control. Hence we also needed to make a custom dashboard (I prefer using Blynk) as well as switch our microcontroller to ESP-32. Thus, we divided our work with me focusing on connecting the ESP-32 and making the dashboard.
+
+## Working on Conveyor Belt Frame
+During the first half of the day, I helped one of my teammates figure out the measurements of the conveyor belt support using a wooden prototype model (which he had made before the asylum), of which Anool sir instructed us to make it out of acrylic and laser cut it after making a CAD model. After this guidance, another one of my teammates took initiative and worked on the CAD model throughout the day.
