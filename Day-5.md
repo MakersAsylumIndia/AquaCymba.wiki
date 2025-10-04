@@ -5,3 +5,5 @@ Our primary concern for today is to make the main body of the boat that actually
 During the first half of the day, I helped one of my teammates figure out the measurements of the conveyor belt support using a wooden prototype model (which he had made before the asylum), of which Anool sir instructed us to make it out of acrylic and laser cut it after making a CAD model. After this guidance, another one of my teammates took initiative and worked on the CAD model throughout the day.
 
 ### Images of Teammate working on making the wooden model
+![IMG_5192](https://github.com/user-attachments/assets/bb99bed1-d0ca-4016-b92b-0cbc782a35f2)
+![IMG_5193](https://github.com/user-attachments/assets/5d10f349-4421-42f7-bca7-62118fc4b543)
