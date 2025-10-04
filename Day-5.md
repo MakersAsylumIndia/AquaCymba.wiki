@@ -3,3 +3,5 @@ Our primary concern for today is to make the main body of the boat that actually
 
 ## Working on Conveyor Belt Frame
 During the first half of the day, I helped one of my teammates figure out the measurements of the conveyor belt support using a wooden prototype model (which he had made before the asylum), of which Anool sir instructed us to make it out of acrylic and laser cut it after making a CAD model. After this guidance, another one of my teammates took initiative and worked on the CAD model throughout the day.
+
+### Images of Teammate working on making the wooden model
