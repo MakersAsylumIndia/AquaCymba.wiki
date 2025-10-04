@@ -9,3 +9,10 @@ During the first half of the day, I helped one of my teammates figure out the me
 ![IMG_5193](https://github.com/user-attachments/assets/5d10f349-4421-42f7-bca7-62118fc4b543)
 ![IMG_5194](https://github.com/user-attachments/assets/c606cb24-bf6f-413d-8c61-18aa9bfa9e51)
 ![IMG_5195](https://github.com/user-attachments/assets/cecea210-9f84-4ad5-aa7c-58501f761c00)
+
+## Working on the CAD model
+As discussed before, Mr Anool told us to utilise acrylic to basically create the framework of the conveyor belt. As such, one of my teammates had to create a CAD model on Autodesk Fusion 360. Throughout this day this teammate modelled, prototyped and laser cut many iterations of the conveyor belt.
+
+### Images of creating the CAD model on Fusion 360
+![IMG_5201](https://github.com/user-attachments/assets/31376648-837b-44ff-a3f2-3069236e9b45)
+
