@@ -7,3 +7,5 @@ During the first half of the day, I helped one of my teammates figure out the me
 ### Images of Teammate working on making the wooden model
 ![IMG_5192](https://github.com/user-attachments/assets/bb99bed1-d0ca-4016-b92b-0cbc782a35f2)
 ![IMG_5193](https://github.com/user-attachments/assets/5d10f349-4421-42f7-bca7-62118fc4b543)
+![IMG_5194](https://github.com/user-attachments/assets/c606cb24-bf6f-413d-8c61-18aa9bfa9e51)
+![IMG_5195](https://github.com/user-attachments/assets/cecea210-9f84-4ad5-aa7c-58501f761c00)
