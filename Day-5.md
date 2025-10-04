@@ -16,3 +16,8 @@ As discussed before, Mr Anool told us to utilise acrylic to basically create the
 ### Images of creating the CAD model on Fusion 360
 ![IMG_5201](https://github.com/user-attachments/assets/31376648-837b-44ff-a3f2-3069236e9b45)
 
+## Transferring the Microcontroller to ESP-32
+Me and one another teammate primarily worked on transferring the circuit from arduino to ESP-32. This primarily consisted of ensuring the connections are valid (according to the correct PWM pins). Lastly, we also had to run through some basic code: First basic blynk code, followed by basic motor code, after which we moved on making the dashboard, which I am planning to create on Blynk. I would like to mention that one of our supervisors was a major help, as they gave us guidance regarding highlighting the advantages of using ESP as well as making us aware of how to connect the pins.
+
+### Images of working on the New Circuit
+
