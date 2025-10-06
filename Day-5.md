@@ -34,3 +34,5 @@ Our 4th Teammate heavily deliberated on how to make the boat structure and talke
 
 ## Additional Moments
 ### Dancing
+<img width="479" height="507" alt="Screenshot 2025-10-06 at 8 28 30 PM" src="https://github.com/user-attachments/assets/c9e8304d-e842-479a-b19c-1691e92753a4" />
+
