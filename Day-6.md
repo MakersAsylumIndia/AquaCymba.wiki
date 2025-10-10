@@ -7,3 +7,23 @@ As mentioned previously, yesterday night, I prepared a dashboard on blynk throug
 Moving forward and backward was quite simple, we simply had to make both propeller motors rotate in the same direction; moving left and right would involve rotating the motors in opposite directions. For moving Right, the right motor would rotate clockwise and the left motor anticlockwise - and vice versa.
 
 ### Images of Working on the IOT
+![IMG_5218](https://github.com/user-attachments/assets/0890213e-a279-44e8-9378-6450afeb1f6f)
+![IMG_5219](https://github.com/user-attachments/assets/e7a72188-e573-44c4-972c-3afde4793182)
+![IMG_5220](https://github.com/user-attachments/assets/9b6bcb78-d972-48c7-92da-bfe200c50cbd)
+
+## Preparing a CAD Model of the Roller Belt support and 3D printing Hinges
+One of my teammates volunteered to dedicating themselves to CAD modelling the Hinge which took him a while but he nailed it (in Day 4) but now he is also CAD modelling the side bars of the conveyor belt. For a faster process, laser cutting was implemented to cut out pieces of acrylic -- although acrylic is brittle, it's appropriate for this prototype model. The design files and some schematic diagrams are uploaded on the AquaCymba Repository alongside the code discussed previously.
+
+### Images of Teammate working and CAD models and refinining them with a supervisor
+![IMG_5222](https://github.com/user-attachments/assets/c4911069-f282-4733-9b9d-5a488f2428a7)
+![IMG_5221](https://github.com/user-attachments/assets/07e01383-e982-4ee9-a991-bad09edf0b13)
+
+## Testing the Conveyor Belt
+Finally, after arduous hours of refining the CAD model (and taking multiple laser cuts) we finally got the right dimensions to loop the conveyor belt around two opposite axles (PVC pipes) with just the right amount of tension. Finally the 3D printed hinges contained extruding nozzles that just fit the nozzle of the motors, allowing us to connect the conveyor belt to the motors.
+
+### Images of Propped Conveyor Belt
+![Uploading IMG_5223.JPG…]
+![IMG_5224](https://github.com/user-attachments/assets/b8571abb-1ed8-48d5-b68e-c9d187656480)
+()
+
+
