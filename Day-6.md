@@ -25,5 +25,11 @@ Finally, after arduous hours of refining the CAD model (and taking multiple lase
 ![IMG_5224](https://github.com/user-attachments/assets/b8571abb-1ed8-48d5-b68e-c9d187656480)
 ![IMG_5223](https://github.com/user-attachments/assets/0564dc8f-8b2f-4204-8d1b-07aff790db7f)
 
+## Big Disaster
+Just as we had the feeling that the project was near its conclusion, something big happened. While I was propping the side panels for the Conveyor Belt, the acrylic broke! This happened because the wires soldered to the motors kept coming off and when we did solder them, the connections were basically reversed for one of the motors. This meant that once I clicked the button on my phone the the conveyor belt motors were both rotating on opposite directions and thus deformed the acrylic. However, the acrylic hadn't cracked just yet, while we were trying to remove the motors for rewiring and adjustments - as the motor nozzles were tighly clamped the extrusions of the 3d printed hinges - the acrylic cracked. This just highlighted the weakness of acrylic that anyone should be aware of.
+
+### Images of the broken components
+![IMG_5225](https://github.com/user-attachments/assets/6edb10a0-fa52-402a-8392-7bfb39c1307f)
+![IMG_5226](https://github.com/user-attachments/assets/2d04e718-84bd-48a0-a0f0-8e0b71372bc4)
 
 
