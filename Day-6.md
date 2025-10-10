@@ -41,7 +41,7 @@ Just as we had the feeling that the project was near its conclusion, something b
 At the end, we realized that another mistake was that the dimensions of the side panels were composed of correct heights in the vertical supports of the acrylic as well. Thus, after the disaster, our aforementioned teammate once again indulged themselves with making changes to the CAD model and laser cut yet more pieces (2x). After the laser cutting, we finally set up everything up like we were supposed to and finally finished the project. In the end, while we were testing we double checked all the wiring was proper and finally ran some tests. We did  run into trouble with the inner side of the conveyor belt slipping due the molten rubber of the belt (as we had to shorten the conveyor belt loop using power tools and soldering rod) which lacks friction. This was simply fixed with us sanding the portion fixing our problem. Finally we also checked the ability of the conveyor belt to pick objects and we found that this was also a problem. Thus, we simply applied some double sided tape on the conveyor belt with the tape protector in place the top face of the tape. This basically made hinges by which 'trash' can be carried. Next, we double checked the propeller motors which were working as usual. Thus we concluded that our prototype was ready.
 
 ### Images of Final Model
-![IMG_5232 2](https://gi
+![IMG_5232 2](https://github.com/user-attachments/assets/64df16cf-f6a1-47ff-a002-dc497a6373c3)
 ![IMG_5233 2](https://github.com/user-attachments/assets/160e2ddf-a24e-450d-a73b-269a87dc7e75)
-thub.com/user-attachments/assets/4af768ab-7863-422f-859b-4169ccbfe7db)
+
 
