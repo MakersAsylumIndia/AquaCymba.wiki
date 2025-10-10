@@ -22,8 +22,8 @@ One of my teammates volunteered to dedicating themselves to CAD modelling the Hi
 Finally, after arduous hours of refining the CAD model (and taking multiple laser cuts) we finally got the right dimensions to loop the conveyor belt around two opposite axles (PVC pipes) with just the right amount of tension. Finally the 3D printed hinges contained extruding nozzles that just fit the nozzle of the motors, allowing us to connect the conveyor belt to the motors.
 
 ### Images of Propped Conveyor Belt
-![Uploading IMG_5223.JPG…]
 ![IMG_5224](https://github.com/user-attachments/assets/b8571abb-1ed8-48d5-b68e-c9d187656480)
-()
+![IMG_5223](https://github.com/user-attachments/assets/0564dc8f-8b2f-4204-8d1b-07aff790db7f)
+
 
 
